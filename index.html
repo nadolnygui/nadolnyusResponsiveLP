@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nadolnyus - Sites para facilitar seu negócio</title>
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-container">
+            <a href="#home" class="logo">
+                <i class="ph ph-code"></i> Nadolnyus
+            </a>
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#servicos" class="nav-link">Serviços</a></li>
+                    <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                    <li><a href="#solucoes" class="nav-link">Soluções</a></li>
+                    <li><a href="#processo" class="nav-link">Processo</a></li>
+                    <li><a href="#contato" class="nav-link">Contato</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button id="theme-toggle" class="icon-btn" aria-label="Trocar tema">
+                    <i class="ph ph-moon"></i>
+                </button>
+                <a href="#contato" class="btn btn-primary d-none-mobile">
+                    Solicitar orçamento
+                </a>
+                <button class="icon-btn menu-btn" id="menu-btn" aria-label="Abrir menu">
+                    <i class="ph ph-list"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section id="home" class="hero">
+            <div id="carousel" class="carousel">
+                <div class="carousel-slide active">
+                    <img src="img/slide01.jpg" alt="Pessoa trabalhando em um site" class="carousel-bg">
+                    <div class="carousel-content container">
+                        <h1>Criamos sites que facilitam o crescimento do seu negócio</h1>
+                        <p>
+                            A Nadolnyus desenvolve sites modernos, responsivos e organizados
+                            para empresas que desejam melhorar sua presença digital.
+                        </p>
+                        <a href="#servicos" class="btn btn-primary">
+                            Conheça nossos serviços
+                        </a>
+                    </div>
+                </div>
+                <div class="carousel-slide">
+                    <img src="img/slide02.jpg" alt="Notebook com projeto digital" class="carousel-bg">
+                    <div class="carousel-content container">
+                        <h1>Sua empresa com uma presença digital profissional</h1>
+                        <p>
+                            Transformamos ideias em páginas funcionais, acessíveis e adaptadas
+                            para computadores, tablets e celulares.
+                        </p>
+                        <a href="#contato" class="btn btn-primary">
+                            Fale conosco
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control prev" id="btn-prev" aria-label="Slide anterior">
+                <i class="ph ph-caret-left"></i>
+            </button>
+            <button class="carousel-control next" id="btn-next" aria-label="Próximo slide">
+                <i class="ph ph-caret-right"></i>
+            </button>
+        </section>
+        <section id="servicos" class="section bg-alt">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Nossos Serviços</h2>
+                    <div class="line"></div>
+                    <p>
+                        Criamos soluções digitais para pequenos negócios, profissionais autônomos
+                        e empresas que precisam se destacar na internet.
+                    </p>
+                </div>
+                <div class="grid grid-cards">
+                    <article class="card">
+                        <div class="card-icon-wrapper">
+                            <i class="ph ph-monitor"></i>
+                        </div>
+                        <h3>Sites Institucionais</h3>
+                        <p>
+                            Desenvolvemos sites para apresentar sua empresa, seus serviços,
+                            sua história e seus canais de contato de forma profissional.
+                        </p>
+                        <a href="#contato" class="btn btn-outline">Solicitar</a>
+                    </article>
+                    <article class="card">
+                        <div class="card-icon-wrapper">
+                            <i class="ph ph-rocket-launch"></i>
+                        </div>
+                        <h3>Landing Pages</h3>
+                        <p>
+                            Criamos páginas focadas em campanhas, divulgação de produtos,
+                            captação de clientes e apresentação de ofertas.
+                        </p>
+                        <a href="#contato" class="btn btn-outline">Solicitar</a>
+                    </article>
+                    <article class="card">
+                        <div class="card-icon-wrapper">
+                            <i class="ph ph-wrench"></i>
+                        </div>
+                        <h3>Manutenção Web</h3>
+                        <p>
+                            Realizamos ajustes, melhorias, correções e atualizações para manter
+                            seu site organizado, funcional e atualizado.
+                        </p>
+                        <a href="#contato" class="btn btn-outline">Solicitar</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section id="sobre" class="section stats-section">
+            <div class="container">
+                <div class="section-title title-light">
+                    <h2>Por que escolher a Nadolnyus?</h2>
+                    <div class="line"></div>
+                    <p>
+                        Nossa proposta é entregar sites objetivos, responsivos e fáceis de usar.
+                    </p>
+                </div>
+                <div class="grid grid-stats">
+                    <div class="stat-box">
+                        <i class="ph ph-folder-open"></i>
+                        <span class="stat-num" data-target="25">0</span>
+                        <p>Projetos planejados</p>
+                    </div>
+                    <div class="stat-box">
+                        <i class="ph ph-device-mobile"></i>
+                        <span class="stat-num" data-target="100">0</span>
+                        <p>Layouts responsivos</p>
+                    </div>
+                    <div class="stat-box">
+                        <i class="ph ph-list-checks"></i>
+                        <span class="stat-num" data-target="5">0</span>
+                        <p>Etapas de desenvolvimento</p>
+                    </div>
+                    <div class="stat-box">
+                        <i class="ph ph-headset"></i>
+                        <span class="stat-num" data-target="24">0</span>
+                        <p>Horas de suporte inicial</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="solucoes" class="section">
+            <div class="container grid dual-layout">
+                <div class="news-container">
+                    <h3 class="box-title">Soluções para negócios</h3>
+                    <article class="news-item">
+                        <img src="img/news01.jpg" alt="Site para loja" class="news-img">
+                        <div class="news-text">
+                            <h4>Site para loja ou comércio local</h4>
+                            <span class="news-date">Presença digital</span>
+                            <p>
+                                Uma página profissional ajuda clientes a conhecerem seus produtos,
+                                horários, localização e formas de atendimento.
+                            </p>
+                        </div>
+                    </article>
+                    <article class="news-item">
+                        <img src="img/news02.jpg" alt="Site para prestador de serviços" class="news-img">
+                        <div class="news-text">
+                            <h4>Site para prestador de serviços</h4>
+                            <span class="news-date">Divulgação profissional</span>
+                            <p>
+                                Ideal para autônomos e empresas que desejam apresentar serviços,
+                                diferenciais, portfólio e canais de orçamento.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+                <div class="events-container" id="processo">
+                    <h3 class="box-title">Nosso processo</h3>
+                    <div class="event-item">
+                        <div class="event-calendar">
+                            <span class="day">1</span>
+                            <span class="month">Etapa</span>
+                        </div>
+                        <div class="event-text">
+                            <h4>Briefing</h4>
+                            <span class="event-meta">
+                                <i class="ph ph-chat-circle-text"></i>
+                                Entendemos a ideia, o público e o objetivo do site.
+                            </span>
+                        </div>
+                    </div>
+                    <div class="event-item">
+                        <div class="event-calendar">
+                            <span class="day">2</span>
+                            <span class="month">Etapa</span>
+                        </div>
+                        <div class="event-text">
+                            <h4>Design e desenvolvimento</h4>
+                            <span class="event-meta">
+                                <i class="ph ph-code"></i>
+                                Criamos a estrutura visual e programamos o site.
+                            </span>
+                        </div>
+                    </div>
+                    <div class="event-item">
+                        <div class="event-calendar">
+                            <span class="day">3</span>
+                            <span class="month">Etapa</span>
+                        </div>
+                        <div class="event-text">
+                            <h4>Entrega e ajustes</h4>
+                            <span class="event-meta">
+                                <i class="ph ph-check-circle"></i>
+                                Testamos, ajustamos e deixamos o site pronto para publicação.
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section bg-alt" id="contato">
+            <div class="container grid contact-layout">
+                <div class="contact-info">
+                    <h2>Vamos tirar sua ideia do papel?</h2>
+                    <p>
+                        Entre em contato para solicitar um orçamento ou conversar sobre
+                        o site ideal para o seu negócio.
+                    </p>
+                    <ul class="contact-list">
+                        <li>
+                            <i class="ph ph-envelope-simple"></i>
+                            contato@nadolnyus.com.br
+                        </li>
+                        <li>
+                            <i class="ph ph-phone"></i>
+                            (47) 99999-0000
+                        </li>
+                        <li>
+                            <i class="ph ph-globe"></i>
+                            Atendimento online para empresas e profissionais
+                        </li>
+                    </ul>
+                </div>
+                <div class="contact-form">
+                    <form id="contact-form">
+                        <div class="input-group">
+                            <label for="nome">Como devemos te chamar?</label>
+                            <input type="text" id="nome" placeholder="Seu nome completo" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="email">E-mail para contato</label>
+                            <input type="email" id="email" placeholder="seu.melhor@email.com" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="msg">Mensagem</label>
+                            <textarea id="msg" rows="4" placeholder="Digite sua mensagem" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-full">
+                            Enviar mensagem
+                        </button>
+                        <p id="form-message" class="form-message"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container grid footer-grid">
+            <div class="brand-col">
+                <a href="#home" class="logo">
+                    <i class="ph ph-code"></i> Nadolnyus
+                </a>
+                <p>
+                    Sites modernos, responsivos e funcionais para facilitar
+                    a presença digital do seu negócio.
+                </p>
+            </div>
+            <div class="link-col">
+                <h4>Navegação</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                </ul>
+            </div>
+            <div class="link-col">
+                <h4>Empresa</h4>
+                <ul>
+                    <li><a href="#solucoes">Soluções</a></li>
+                    <li><a href="#processo">Processo</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </div>
+            <div class="social-col">
+                <h4>Acompanhe</h4>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram">
+                        <i class="ph ph-instagram-logo"></i>
+                    </a>
+                    <a href="#" aria-label="LinkedIn">
+                        <i class="ph ph-linkedin-logo"></i>
+                    </a>
+                    <a href="#" aria-label="GitHub">
+                        <i class="ph ph-github-logo"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>
+                &copy; 2026 Nadolnyus. Todos os direitos reservados.
+                Desenvolvedor: Guilherme Nadolny.
+            </p>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
